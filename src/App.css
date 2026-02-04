@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+.fondo{
+    @apply text-white flex justify-around items-start p-5
+}
+.elementos {
+    @apply flex flex-col items-center;
+}
